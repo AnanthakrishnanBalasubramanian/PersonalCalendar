@@ -1,0 +1,116 @@
+# ============================================================================
+# PERSONALIZED CALENDAR EVENTS FILE
+# ============================================================================
+# This is an example file showing the proper format for the calendar generator
+# 
+# To use this:
+# 1. Copy this file and rename it to "birthdays.txt"
+# 2. Update the title with your custom calendar title
+# 3. Add your own events in the format shown below
+# 4. Save and run the calendar generator
+#
+# Format: Month, Day, Event Type, Name
+# - Month: Full month name (January, February, etc.)
+# - Day: Day of the month (1-31)
+# - Event Type: Birthday, Anniversary, Holiday, or custom type
+# - Name: The person's name or event name
+# ============================================================================
+
+Title="Family & Friends - Birthday Calendar 2026"
+
+# ============================================================================
+# JANUARY BIRTHDAYS
+# ============================================================================
+January, 1, Holiday, New Year's Day
+January, 6, Birthday, A. R. Rahman
+January, 16, Birthday, Vijay Sethupathi
+January, 17, Birthday, M. G. Ramachandran (MGR)
+
+# ============================================================================
+# FEBRUARY BIRTHDAYS
+# ============================================================================
+February, 3, Birthday, Silambarasan (Simbu)
+February, 14, Holiday, Valentine's Day
+February, 17, Birthday, Sivakarthikeyan
+
+# ============================================================================
+# MARCH EVENTS
+# ============================================================================
+March, 8, Holiday, International Women's Day
+March, 17, Birthday, St. Patrick's Day Celebration
+
+# ============================================================================
+# APRIL BIRTHDAYS
+# ============================================================================
+April, 1, Holiday, April Fools' Day
+April, 17, Birthday, Vikram
+April, 22, Holiday, Earth Day
+April, 28, Birthday, Samantha Ruth Prabhu
+
+# ============================================================================
+# MAY BIRTHDAYS
+# ============================================================================
+May, 1, Birthday, Ajith Kumar
+May, 4, Birthday, Trisha Krishnan
+May, 5, Holiday, Cinco de Mayo
+May, 25, Birthday, Karthi
+
+# ============================================================================
+# JUNE BIRTHDAYS & CELEBRATIONS
+# ============================================================================
+June, 1, Birthday, Madhavan
+June, 19, Holiday, Father's Day
+June, 22, Birthday, Thalapathy Vijay
+
+# ============================================================================
+# JULY BIRTHDAYS
+# ============================================================================
+July, 4, Holiday, Independence Day
+July, 23, Birthday, Suriya
+July, 28, Birthday, Dhanush
+
+# ============================================================================
+# AUGUST EVENTS
+# ============================================================================
+August, 15, Holiday, National Holiday
+August, 19, Birthday, Famous Actor Birthday
+
+# ============================================================================
+# SEPTEMBER BIRTHDAYS
+# ============================================================================
+September, 10, Birthday, Jayam Ravi
+
+# ============================================================================
+# OCTOBER BIRTHDAYS
+# ============================================================================
+October, 1, Birthday, Sivaji Ganesan
+October, 17, Birthday, Keerthy Suresh
+October, 18, Birthday, Jyothika
+October, 31, Holiday, Halloween
+
+# ============================================================================
+# NOVEMBER BIRTHDAYS
+# ============================================================================
+November, 7, Birthday, Kamal Haasan
+November, 17, Birthday, Gemini Ganesan
+November, 18, Birthday, Nayanthara
+November, 27, Holiday, Thanksgiving
+
+# ============================================================================
+# DECEMBER BIRTHDAYS & HOLIDAYS
+# ============================================================================
+December, 12, Birthday, Rajinikanth
+December, 25, Holiday, Christmas
+December, 31, Holiday, New Year's Eve
+
+# ============================================================================
+# NOTES FOR USERS:
+# ============================================================================
+# - Rename this file to "birthdays.txt" when you're ready to use it
+# - Add or remove events as needed for your calendar
+# - Use full month names (January, February, etc.)
+# - Day must be valid for that month
+# - Event types can be: Birthday, Anniversary, Holiday, or any custom type
+# - Keep names under 15 characters for best display
+# - Lines starting with # are comments and will be ignored
+# ============================================================================
